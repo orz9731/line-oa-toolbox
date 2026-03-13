@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      5.4
 // @description  快捷連結 + 春季報名 + 試上報名 + 請假 + 補課
-// @author       Gemini + Claude
+// @author       Calvin Fang
 // @match        https://chat.line.biz/*
 // @grant        GM_setClipboard
 // ==/UserScript==
